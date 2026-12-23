@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gmlduqzhd123-lab.github.io/sitemap.xml
+Sitemap: https://gmlduqzhd123-lab.github.io/YD_School/sitemap.xml
